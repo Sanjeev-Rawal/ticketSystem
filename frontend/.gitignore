@@ -1,0 +1,9 @@
+gitignore file
+node_modules
+dist
+.env.local
+.env.*.local
+.vscode
+.idea
+*.log
+.DS_Store
